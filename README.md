@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/readme/project-mark.svg" alt="Echo Chamber Buster project mark" width="112">
+  <img src="docs/readme/project-art.webp" alt="Two viewpoints weighing the same idea on a balance" width="220">
 </p>
 
 <h1 align="center">Echo Chamber Buster</h1>
